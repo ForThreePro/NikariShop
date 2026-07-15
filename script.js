@@ -1,11 +1,11 @@
 function askWhats(producto) {
   let msg = `Hola! Quiero cotizar: *${producto}* %0A¿Me das info porfa? 💖`;
-  window.open(`https://wa.me/51936994155?text=${msg}`, '_blank');
+  window.open(`https://wa.me/522321200139?text=${msg}`, '_blank');
 }
 
 function buyWhats(producto, precio) {
   let msg = `Hola! Quiero comprar: *${producto}* - *${precio}* %0A¿Me pasas los datos de pago? 💖`;
-  window.open(`https://wa.me/51936994155?text=${msg}`, '_blank');
+  window.open(`https://wa.me/522321200139?text=${msg}`, '_blank');
 }
 
 function sendTicket(e) {
@@ -19,7 +19,7 @@ function sendTicket(e) {
   msg += `*WhatsApp:* ${whatsapp}%0A`;
   msg += `*Consulta:* ${desc}`;
 
-  window.open(`https://wa.me/51936994155?text=${msg}`, '_blank');
+  window.open(`https://wa.me/522321200139?text=${msg}`, '_blank');
   alert('✅ Enviado! Te respondo pronto');
   document.getElementById('ticketForm').reset();
 }
